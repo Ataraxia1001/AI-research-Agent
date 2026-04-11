@@ -1,0 +1,14 @@
+qdrant:
+  url: https://a8c5942e-44a3-4a14-bc6d-6ae3d44a7be5.eu-west-2-0.aws.cloud.qdrant.io
+  collection: pdf_documents
+
+embedding:
+  model: BAAI/bge-small-en-v1.5
+
+openai:
+  model: gpt-4o-mini
+
+rag:
+  chunk_size: 1000
+  chunk_overlap: 150
+  top_k: 5
